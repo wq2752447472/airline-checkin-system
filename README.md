@@ -36,9 +36,16 @@ option labels in the localized build.
 ## Version history
 
 See [VERSION-HISTORY.md](VERSION-HISTORY.md) (Chinese) for the milestone-by-
-milestone record, reconstructed from migrations and file diffs. Only the
-upstream baseline and the final RC2 are complete source snapshots; the
-intermediate milestones are documented as such, not fabricated as commits.
+milestone record, reconstructed from migrations and file diffs. The original, RC2 and RC3 source snapshots are archived privately.
+
+### RC3 — School deployment candidate · 2026-12-11
+
+RC3 expands the Chongqing teaching network to 78 airports and 154 directional
+routes. Students can view an issued ticket’s itinerary from Manage Booking.
+Instructors can restore both classroom records and images from a baseline.
+
+See the [RC3 verification notes](VERSION-HISTORY.md#rc3-学校教学版)
+for tested workflows and outstanding on-site checks.
 
 ## License
 
